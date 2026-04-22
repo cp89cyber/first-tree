@@ -50,7 +50,7 @@
     "test:dist": "FIRST_TREE_DIST_TESTS=1 vitest run tests/dist",
     "test:release": "FIRST_TREE_RELEASE_TESTS=1 vitest run tests/release",
     "test:agent": "FIRST_TREE_AGENT_TESTS=1 vitest run tests/agent-e2e",
-    "test": "vitest run",
+    "test": "node scripts/run-vitest.js run",
     "eval": "vitest run --config vitest.eval.config.ts",
     "typecheck": "tsc --noEmit",
     "validate:skill": "python3 ./scripts/quick_validate.py ./skills/first-tree && bash ./scripts/check-skill-sync.sh",
